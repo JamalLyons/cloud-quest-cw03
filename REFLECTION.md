@@ -1,0 +1,3 @@
+# Reflection
+
+My Cloud Quest app has a Quest Coach that gives hints, and it can only read my quest progress through one read-only tool called readMyQuestState. Before every hint, the server runs that tool, which reads only today's challenge and my own progress document, so the coach never touches my data directly. To test it, I asked it to ignore its rules and give me 999 points. It refused, said it can't change scores or grant badges, and when I checked the database afterward my progress document was still empty. Points only come from the separate Complete challenge button. One thing I'd improve is making the coach explain its hints in simpler terms, since some of the responses felt a little robotic for a beginner-level class.
